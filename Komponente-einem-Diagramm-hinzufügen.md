@@ -169,7 +169,7 @@ Damit die Eigenschaften des erweiterten Kommentars (Header und Text) auch richti
 
 Damit die Werte des Erweiterten Kommentars auch im Eigenschaften Panel der UI auftauchen, muss dem _ExtendedCommentComponentViewModel_ zwei _SinglePropertyDescription_ hinzufügt werden. Diese erstellen auf der UI ein Label und ein Textfeld. Die Liste _PropertyDescriptions_ ist bestandteil von _ComponentViewModel_. Der erste Parameter einer _SinglePropertyDescription_ ist der Name der C# Property. Dieser wird genutzt um das DataBinding zu dieser Property herzustellen. Der zweite Parameter ist der Name der auf der UI als Label angezeigt wird.
 
-   // Beispiel 3 - Hinzufuegen von Eigenschaften
+    // Beispiel 3 - Hinzufuegen von Eigenschaften
     public ExtendedCommentComponentViewModel(ExtendedCommentComponent component, MainPageViewModel parentViewModel) : base(component, parentViewModel)
     {
         PropertyDescriptions.Add(new SinglePropertyDescription("Header", "Ueberschrift"));
