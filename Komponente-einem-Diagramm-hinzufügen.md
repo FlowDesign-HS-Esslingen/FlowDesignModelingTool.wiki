@@ -1,4 +1,3 @@
-# Komponente einem Diagramm hinzufügen
 Als Beipiel wird ein Erweiterter Kommentar einem FlowView Diagramm hinzugefügt.
 
 ## Schritt 1: Model erstellen
